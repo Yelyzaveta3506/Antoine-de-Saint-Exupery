@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Антуан де Сент-Екзюпері — урок зарубіжної літератури, 7 клас</title>
+<meta name="claude:search" content="Інтерактивний освітній вебдодаток для уроку зарубіжної літератури в 7 класі про Антуана де Сент-Екзюпері та казку-притчу «Маленький принц». Містить стрічку життя з картками, теми й образи твору, культурний контекст, вікторину «Правда чи міф» і вправу з цитатами. М’який м’ятно-зелений дизайн.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%233fbf8f%22/><path d=%22M6 17l20-7-7 12-3-5z%22 fill=%22%23fff%22/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;600;800&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{--bg1:#e8f8f0;--bg2:#f6fcf9;--card:#fff;--ink:#1d3a31;--soft:#4f6d62;--mint:#3fbf8f;--mint-d:#1f8a62;--mint-l:#d6f3e5;--line:#cfe9dd;--gold:#e9b949;--bad:#c4554d;--shadow:0 8px 24px rgba(31,138,98,.12);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#0f2a21;--bg2:#12322766;--card:#17382c;--ink:#e6f6ee;--soft:#a8c9ba;--mint:#4cd29f;--mint-d:#7be0b8;--mint-l:#1f4a3a;--line:#2a5646;--shadow:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--bg2);background-image:linear-gradient(180deg,var(--bg1),var(--bg2) 60%,var(--bg1));background-attachment:fixed}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,4vw,2.2rem)}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 20px;align-items:center}
+.nav b{font-family:Lora,serif;margin-right:auto;white-space:nowrap;color:var(--mint-d)}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--soft);padding:6px 12px;border-radius:99px;font-weight:600;font-size:.92rem}
+.nav a:hover,.nav a:focus-visible{background:var(--mint-l);color:var(--ink);outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{padding-top:40px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);margin-bottom:.15em}
+.years{display:inline-block;background:var(--mint-l);color:var(--mint-d);font-weight:800;padding:4px 14px;border-radius:99px;margin-bottom:14px}
+.hook{font-size:1.15rem}
+blockquote.epi{margin:20px 0;padding:14px 18px;border-left:5px solid var(--mint);background:var(--card);border-radius:0 16px 16px 0;box-shadow:var(--shadow);font-family:Lora,serif;font-style:italic;font-size:1.1rem}
+blockquote.epi small{display:block;font:600 .85rem Nunito,sans-serif;color:var(--soft);margin-top:4px}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--mint-d);color:#fff;font:800 1rem Nunito,sans-serif;padding:13px 28px;border-radius:99px;text-decoration:none;box-shadow:0 6px 16px rgba(31,138,98,.3);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.art{background:var(--card);border-radius:32px;box-shadow:var(--shadow);padding:10px;border:1px solid var(--line)}
+.art svg{width:100%;height:auto;display:block;border-radius:24px}
+.card{background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:22px;border:1px solid var(--line)}
+.lead{color:var(--soft);font-size:1.05rem}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0;position:relative}
+
+.tl{position:relative;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:14px 8px;text-align:center;cursor:pointer;font:700 .95rem/1.25 Nunito,sans-serif;color:var(--ink);box-shadow:var(--shadow);transition:.2s}
+.tl span{display:inline-block;padding:2px 12px;margin-bottom:8px;background:var(--mint-l);border-radius:99px;font-size:.8rem;color:var(--mint-d)}
+.tl[aria-selected=true]{border-color:var(--mint);background:var(--mint-l);transform:translateY(-4px)}
+.detail{min-height:150px}
+.detail h3{color:var(--mint-d)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:99px;font:700 .95rem Nunito,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--mint-d);color:#fff;border-color:var(--mint-d)}
+.idea{margin-top:20px;background:linear-gradient(135deg,var(--mint-d),#2fae7e);color:#fff;border-radius:24px;padding:24px 26px;box-shadow:var(--shadow)}
+.idea h3{color:#fff}.idea p{margin:0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tag{display:inline-block;font-weight:800;background:var(--mint-d);color:#fff;border-radius:10px;padding:2px 10px;margin-bottom:10px;font-size:.9rem}
+.integrity{margin-top:20px;border:2px dashed var(--mint);border-radius:22px;padding:18px 22px;background:var(--card)}
+.qbox .q{font:700 1.15rem/1.4 Nunito,sans-serif;margin-bottom:16px}
+.answers{display:flex;gap:12px;flex-wrap:wrap}
+.ans{flex:1;min-width:140px;border:2px solid var(--mint);background:var(--card);color:var(--ink);font:800 1.05rem Nunito,sans-serif;padding:13px;border-radius:16px;cursor:pointer}
+.ans:hover:not(:disabled){background:var(--mint-l)}
+.ans:disabled{cursor:default;opacity:.6}
+.fb{margin-top:16px;padding:14px 16px;border-radius:16px;display:none}
+.fb.ok{display:block;background:var(--mint-l);border-left:5px solid var(--mint-d)}
+.fb.no{display:block;background:#fbe6e3;color:#5a1f1a;border-left:5px solid var(--bad)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:16px}
+.bar i{display:block;height:100%;width:0;background:var(--mint);transition:width .3s}
+.meta{display:flex;justify-content:space-between;color:var(--soft);font-weight:600;font-size:.9rem;margin-bottom:6px}
+.qcards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.qc{text-align:left;cursor:pointer;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:20px;padding:18px;font:italic 500 1.02rem/1.45 Lora,serif;box-shadow:var(--shadow);transition:.2s}
+.qc:hover{border-color:var(--mint)}
+.qc[aria-expanded=true]{border-color:var(--mint-d);background:var(--mint-l)}
+.qc .hint{display:none;margin-top:12px;font:400 .95rem/1.5 Nunito,sans-serif;font-style:normal;color:var(--ink)}
+.qc[aria-expanded=true] .hint{display:block}
+.hint b{color:var(--mint-d)}
+textarea{width:100%;min-height:90px;margin-top:10px;border:2px solid var(--line);border-radius:14px;padding:10px;font:400 1rem Nunito,sans-serif;background:var(--card);color:var(--ink);resize:vertical}
+footer{text-align:center;color:var(--soft);padding:30px 20px 40px;font-size:.9rem}
+@media (max-width:760px){.hero .grid,.three,.qcards{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.timeline::before{display:none}section{padding:40px 0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.pc h3{font-size:1.1rem;color:var(--mint-d)}.pc p{margin:0}details.card{margin-bottom:12px;padding:16px 22px}summary{cursor:pointer;font-weight:800;color:var(--mint-d)}details p{margin:10px 0 0}.big{font-size:1.05rem}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><b>Екзюпері, 7 клас</b><a href="#life">Життя</a><a href="#work">Твір</a><a href="#world">Образи й ідеї</a><a href="#culture">Контекст</a><a href="#train">Тренажер</a></div></header>
+
+<main>
+<section class="hero"><div class="wrap grid">
+<div>
+<span class="years">1900 — 1944</span>
+<h1>Антуан де Сент-Екзюпері</h1>
+<p class="hook">Уявіть людину, яка шукала сенс життя не в кабінеті, а в небі й пустелі: літала над горами й океаном, розбивалася в пустелі й чекала порятунку — а потім написала книжку, яку читають і діти, і дорослі в усьому світі. Що він там побачив?</p>
+<blockquote class="epi">«Зорко лише серце. Найголовнішого очима не побачиш.»<small>«Маленький принц» (формулювання може відрізнятися в різних перекладах)</small></blockquote>
+<a class="btn" href="#life">Почати вивчення</a>
+</div>
+<div class="art" aria-label="Ілюстрація: маленька планета, літак і зірки">
+<svg viewBox="0 0 400 360" role="img" aria-label="Літак над маленькою планетою з трояндою">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bdeed7"/><stop offset="1" stop-color="#f1fbf6"/></linearGradient></defs>
+<rect width="400" height="360" fill="url(#sky)"/>
+<g fill="#fff"><circle cx="60" cy="50" r="3"/><circle cx="340" cy="70" r="4"/><circle cx="300" cy="150" r="2.5"/><circle cx="90" cy="130" r="2"/><circle cx="200" cy="30" r="3"/></g>
+<g fill="#e9b949"><path d="M330 40l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M50 200l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+<circle cx="200" cy="330" r="130" fill="#3fbf8f"/><circle cx="200" cy="330" r="130" fill="none" stroke="#1f8a62" stroke-width="4" stroke-dasharray="3 12"/>
+<g transform="translate(200 198)"><circle cy="-34" r="11" fill="#f6d8b0"/><path d="M-11 -24h22l5 34h-32z" fill="#e9b949"/><path d="M-12 -40q12-14 24 0z" fill="#f2cf5b"/><rect x="-9" y="10" width="7" height="12" fill="#1f8a62"/><rect x="2" y="10" width="7" height="12" fill="#1f8a62"/><path d="M-11 -20q-20 10-26 22" stroke="#1f8a62" stroke-width="4" fill="none"/></g>
+<g transform="translate(262 232)"><path d="M0 0v-24" stroke="#1f8a62" stroke-width="3"/><circle cy="-30" r="9" fill="#e5586c"/><circle cy="-30" r="4" fill="#c33a50"/><path d="M0 -8q-10-2-12-8M0 -8q10-2 12-8" stroke="#1f8a62" stroke-width="3" fill="none"/><path d="M-16 -50q16-12 32 0v24q-16 10-32 0z" fill="#fff" opacity=".35" stroke="#1f8a62"/></g>
+<g transform="translate(70 90) rotate(-12)"><path d="M0 0l60 8-60 8z" fill="#fff" stroke="#1f8a62" stroke-width="3"/><path d="M20 8l-18-26h14l22 26zM20 8l-18 26h14l22-26z" fill="#e5f7ee" stroke="#1f8a62" stroke-width="3"/><circle cx="64" cy="8" r="3" fill="#1f8a62"/></g>
+<path d="M10 120q20 6 40-4" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="4 7"/>
+</svg></div>
+</div></section>
+
+<section id="life"><div class="wrap">
+<h2>Людина за текстом</h2>
+<p class="lead">Натискайте на картки — кожна відкриває епізод життя митця, який допомагає зрозуміти його книжки.</p>
+<div class="timeline" role="tablist" aria-label="Стрічка життя" id="tl"></div>
+<div class="card detail" id="detail" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Твір: «Маленький принц»</h2>
+<p class="lead">Теоретична довідка до уроку: паспорт твору, сюжет і літературознавчі поняття.</p>
+<div class="three">
+<div class="card pc"><h3>Жанр і час створення</h3><p>Казка-притча (повість-казка). Написана 1942 року.</p></div>
+<div class="card pc"><h3>Тема</h3><p>Подорож маленького принца, пошук сенсу життя, сутність любові та секрет дружби.</p></div>
+<div class="card pc"><h3>Ідея</h3><p>Справжня мудрість полягає в умінні за зовнішнім побачити приховану суть. Твір уславлює дитинство, коли почуття й думки чисті, а погляд на світ безкорисливий.</p></div>
+<div class="card pc"><h3>Проблеми</h3><p>Діти й дорослі, любов і відповідальність, сутність буття людини, її місце у світі, повернення моральних орієнтирів і пошук виходу з духовної темряви.</p></div>
+<div class="card pc"><h3>Композиція</h3><p>Основа твору — прийом мандрівки та діалоги. Сюжет алегоричний: пригоди тут є способом поставити важливі життєві питання, а відповіді на них дає дитяче серце принца.</p></div>
+<div class="card pc"><h3>Оповідач</h3><p>Льотчик, який симпатизує цінностям дитячого світу, — його позиція збігається з авторською. У сюжеті відбилися льотна служба, аварія в пустелі, захоплення малюванням, але це казка, а не розповідь про власне життя.</p></div>
+</div>
+<h3 style="margin-top:40px">Сюжет: від зустрічі в пустелі до повернення додому</h3>
+<p class="lead">Оберіть етап, щоб побачити, що в ньому відбувається.</p>
+<div class="tabs" id="st" role="tablist"></div>
+<div class="card" id="sp" role="tabpanel" aria-live="polite"></div>
+<h3 style="margin-top:40px">Словничок літературних понять</h3>
+<details class="card"><summary>Казка-притча</summary><p>Твір, який має казкову форму (вигадані герої, подорож), але містить повчальний зміст. Читач мусить «розгадати» мораль і застосувати її до свого життя.</p></details>
+<details class="card"><summary>Алегорія</summary><p>Інакомовлення: образ чи подія означають щось інше, ніж здається на поверхні. Так, пригоди принца алегорично відповідають на питання про любов, дружбу й відповідальність.</p></details>
+<details class="card"><summary>Символ</summary><p>Образ, що має широке узагальнене значення. Троянда — символ любові й турботи, колодязь у пустелі — символ духовного джерела, яке не видно очима.</p></details>
+<details class="card"><summary>Оповідач</summary><p>Той, від чийого імені розповідається історія. Тут це льотчик, який став дорослим, але зберіг здатність розуміти дитину.</p></details>
+<details class="card"><summary>Прийом мандрівки</summary><p>Композиційний прийом: герой відвідує різні місця й зустрічає різних персонажів. Кожна зустріч розкриває окрему сторону людського життя.</p></details>
+</div></section>
+
+<section id="world"><div class="wrap">
+<h2>Світ творчості та ідей</h2>
+<p class="lead">«Маленький принц» — казка-притча: проста історія, за якою ховається глибокий життєвий урок. Алегорія — це образ, що означає щось більше, ніж виглядає.</p>
+<div class="tabs" role="tablist" id="wt"></div>
+<div class="card" id="wp" role="tabpanel" aria-live="polite"></div>
+<div class="idea"><h3>Головна ідея: особиста відповідальність</h3><p>«Ти назавжди береш на себе відповідальність за тих, кого приручив» — каже Лис. Приручити означає створити зв’язок, а зв’язок вимагає турботи, вірності й готовності діяти. Відповідальність — це не обов’язок «згори», а вибір серця.</p></div>
+</div></section>
+
+<section id="culture"><div class="wrap">
+<h2>Культурний та український контекст</h2>
+<div class="three">
+<div class="card"><span class="tag">ЛК</span><h3>Літературний контекст</h3><p>Екзюпері сам створив акварельні малюнки до «Маленького принца»: хлопчик, змій-удав, троянда, астероїди. Текст і зображення тут діють разом — малюнок не прикраса, а частина розповіді.</p></div>
+<div class="card"><span class="tag">УС</span><h3>Український складник</h3><p>Казку перекладали українською різні перекладачі, тому тексти відрізняються словами й інтонацією. Порівняйте два уривки: що змінюється, коли той самий образ звучить по-різному?</p></div>
+<div class="card"><span class="tag">МТ</span><h3>Міжтекстові зв’язки</h3><p>Твір має екранізації. Одна з відомих — анімаційний фільм «Маленький принц» (2015, реж. Марк Осборн): у ньому до історії принца додано сучасну дівчинку та її зустріч із Літником.</p></div>
+</div>
+<div class="integrity"><b>Академічна доброчесність.</b> Коли цитуєте, вказуйте видання й ім’я перекладача — цитата з одного перекладу не збігається дослівно з іншим. Фільм — це інтерпретація, а не сам текст: розрізняйте, що належить автору, а що кінематографістам. Власну думку формулюйте своїми словами.</div>
+</div></section>
+
+<section id="train"><div class="wrap">
+<h2>Інтерактивний тренажер</h2>
+<h3>Правда чи міф про митця?</h3>
+<div class="card qbox" id="quiz"></div>
+<h3 style="margin-top:44px">Обери цитату — сформулюй власну думку</h3>
+<p class="lead">Оберіть картку, прочитайте підказки для обговорення й запишіть свою думку. Текст нікуди не надсилається.</p>
+<div class="qcards" id="qs"></div>
+</div></section>
+</main>
+<footer>Урок зарубіжної літератури, 7 клас, розділ «Особиста відповідальність»</footer>
+
+<script>
+const life=[
+["1900—1912","Дитинство і перший політ","Антуан народився 1900 року в Ліоні в аристократичній родині. У чотири роки втратив батька, а головною людиною в його житті стала мати. Однолітки дражнили його за кирпатий ніс, мати ж називала його «король-сонце» за доброту й веселу вдачу. У 12 років він уперше піднявся в повітря на літаку, проте тоді мріяв про море."],
+["1921—1923","Небо стає покликанням","Іспити до військово-морської школи він не склав, потім навчався на архітектора. Під час армійської служби почав з роботи в бригаді ремонтників і раптом зрозумів, що авіація — його справжнє покликання. 1923 року літак розбився, пілот отримав травму голови, проте польотів не залишив."],
+["1926—1931","Поштовий пілот і письменник","Він літав на поштових літаках до Північної Африки, а в очікуванні рейсів на краю Сахари взявся за перо. Роман «Південний поштовий» (1929) приніс славу, 1930 року його нагородили орденом Почесного легіону, а «Нічний політ» (1931) здобув премію «Феміна». Відповідальність пілота за пошту стала однією з головних тем його книжок."],
+["1935","Аварія в пустелі","У грудні 1935 року Екзюпері намагався встановити рекорд дальності перельоту Париж — Сайгон, але літак розбився в Лівійській пустелі. Його та механіка Прево через кілька днів врятували бедуїни. Це випробування спраги й самотності вважають поштовхом до «Маленького принца»."],
+["1942","Казка і власні малюнки","Казку створено 1942 року, коли письменник жив у США. Ілюстрації до неї він намалював сам: простим, «дитячим» штрихом, який є частиною задуму. Дослідники часто пов’язують образ Троянди з дружиною письменника Консуело, але автор не робив із твору автобіографію, а створив казку про вигаданого героя."],
+["1939—1944","Війна й останній політ","Восени 1939 року Екзюпері добровільно пішов до армії, здійснив кілька бойових вильотів. Після поразки Франції виїхав до США, а 1943 року вступив до Вільних французьких сил. 31 липня 1944 року він вилетів на завдання й не повернувся. 1988 року біля Марселя знайшли його браслет, а 2003 року підняли рештки літака, проте причину загибелі не встановлено."]];
+const tl=document.getElementById('tl'),dt=document.getElementById('detail');
+life.forEach((l,i)=>{const b=document.createElement('button');b.className='tl';b.setAttribute('role','tab');b.innerHTML=`<span>${l[0]}</span>${l[1]}`;b.onclick=()=>showLife(i);tl.appendChild(b)});
+function showLife(i){[...tl.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));dt.innerHTML=`<h3>${life[i][1]}</h3><p class="lead" style="margin-bottom:10px">${life[i][0]}</p><p>${life[i][2]}</p><p style="color:var(--soft);margin:0"><b>Подумайте:</b> як цей факт допомагає зрозуміти «Маленького принца»?</p>`}
+showLife(0);
+
+const world=[
+["Льотчик","Оповідач — дорослий, який не забув дитинство. У дитинстві його малюнки не зрозуміли дорослі, і він обрав «серйозне» ремесло. Зустріч із принцом повертає йому здатність бачити суть."],
+["Планета","Крихітна планета принца — його дім і сфера відповідальності. Щоранку він прибирає її й вириває паростки баобабів. Так автор нагадує: порядок у світі починається з турботи про своє."],
+["Баобаби","Баобаби прагнуть своїм могутнім корінням розірвати планету. Якщо не вирвати їх вчасно, вони знищать усе. Це образ лінощів і шкідливих звичок, а ширше — небезпеки, яку не можна відкладати."],
+["Троянда","Троянда примхлива, горда й беззахисна, але для принца вона єдина. Вона символізує людину, яку любиш і про яку піклуєшся. Принц повертається до неї, бо зрозумів: любов — це відповідальність."],
+["Лис","Лис пояснює, що означає «приручити»: стати для когось єдиним, витратити на нього час. Саме він відкриває головну таємницю казки про зорке серце й відповідальність за тих, кого приручив."],
+["Змія","Гадюка в пустелі пов’язана з поверненням принца додому. Читачі трактують цей епізод по-різному, тож він добра тема для обговорення."],
+["Дорослі на астероїдах","Король, марнославний, п’яниця, ділова людина, ліхтарник і географ зайняті владою, славою, грошима чи правилами. Вони не бачать головного, і принц не розуміє, чому дорослі такі дивні."]];
+const wt=document.getElementById('wt'),wp=document.getElementById('wp');
+world.forEach((w,i)=>{const b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.textContent=w[0];b.onclick=()=>{[...wt.children].forEach((x,j)=>x.setAttribute('aria-selected',j===i));wp.innerHTML=`<h3>${w[0]}</h3><p style="margin:0">${w[1]}</p>`};wt.appendChild(b)});
+wt.firstChild.click();
+
+const stg=[["Експозиція","Оповідач згадує, як у дитинстві намалював удава, що проковтнув слона, а дорослі побачили лише капелюх. Він облишив малювання, обрав інше ремесло й став льотчиком."],["Зав’язка","Шість років тому літак оповідача розбився в Сахарі. У пустелі він зустрічає незвичайного хлопчика, який просить намалювати баранця."],["Розвиток дії","З кожним днем оповідач дізнається більше: про планету принца, баобаби, вулкани, Троянду, мандрівки астероїдами та прибуття на Землю. Тут принц зустрічає змію, квітку, сад троянд, Лиса, стрілочника й крамаря. Разом з оповідачем вони знаходять колодязь."],["Кульмінація","Принц усвідомлює, що мусить повернутися на свою планету до Троянди."],["Розв’язка","Принц повертається додому. Оповідач сумує за ним і хвилюється, бо забув намалювати ремінець для баранця."]];
+const st=document.getElementById('st'),sp=document.getElementById('sp');
+stg.forEach((w,i)=>{const b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.textContent=w[0];b.onclick=()=>{[...st.children].forEach((x,j)=>x.setAttribute('aria-selected',j===i));sp.innerHTML=`<h3>${w[0]}</h3><p class="big" style="margin:0">${w[1]}</p>`};st.appendChild(b)});
+st.firstChild.click();
+const Q=[
+["Сент-Екзюпері був не лише письменником, а й професійним льотчиком.",true,"Правда. Він служив у армії, працював поштовим пілотом, а під час війни літав бойовими маршрутами."],
+["Ілюстрації до «Маленького принца» створив запрошений професійний художник.",false,"Міф. Акварельні малюнки до казки намалював сам автор, і вони є частиною задуму книжки."],
+["Після аварії 1935 року в Лівійській пустелі Екзюпері й механіка Прево врятували бедуїни.",true,"Правда. Через кілька днів без води їх знайшли, а цей досвід вважають поштовхом до написання казки."],
+["Екзюпері з дитинства мріяв лише про небо й одразу вступив до льотної школи.",false,"Міф. Він мріяв про море, не склав іспитів до військово-морської школи, потім вивчав архітектуру, а авіацію відкрив під час армійської служби."],
+["«Маленький принц» був написаний 1942 року, коли автор жив у США.",true,"Правда. Автор виїхав до США після поразки Франції, там і створив казку."],
+["Обставини загибелі письменника повністю з’ясовано.",false,"Міф. Браслет знайшли 1988 року, рештки літака підняли 2003-го, але як саме він загинув, невідомо."]];
+let qi=0,sc=0;const quiz=document.getElementById('quiz');
+function renderQ(){if(qi>=Q.length){const m=sc>=4?'Чудово! Ви добре знаєте митця.':sc>=2?'Непогано! Перечитайте картки життя й спробуйте ще раз.':'Саме час повернутися до стрічки життя.';quiz.innerHTML=`<h3>Результат: ${sc} з ${Q.length}</h3><p>${m}</p><button class="btn" id="rs">Спробувати ще раз</button>`;document.getElementById('rs').onclick=()=>{qi=0;sc=0;renderQ()};return}
+quiz.innerHTML=`<div class="meta"><span>Питання ${qi+1} з ${Q.length}</span><span>Балів: ${sc}</span></div><div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><div class="q">${Q[qi][0]}</div><div class="answers"><button class="ans" data-v="1">Правда</button><button class="ans" data-v="0">Міф</button></div><div class="fb" id="fb" role="status"></div>`;
+quiz.querySelectorAll('.ans').forEach(b=>b.onclick=()=>{const ok=(b.dataset.v==='1')===Q[qi][1];if(ok)sc++;quiz.querySelectorAll('.ans').forEach(x=>x.disabled=true);const fb=document.getElementById('fb');fb.className='fb '+(ok?'ok':'no');fb.innerHTML=`<b>${ok?'Вірно!':'Не зовсім.'}</b> ${Q[qi][2]}<br><br><button class="btn" id="nx">${qi===Q.length-1?'Дізнатися результат':'Далі'}</button>`;document.getElementById('nx').onclick=()=>{qi++;renderQ()}})}
+renderQ();
+
+const C=[
+["«Ти назавжди береш на себе відповідальність за тих, кого приручив.»","За кого ти відповідаєш у своєму житті? Чи може відповідальність бути радістю, а не тягарем?","Почніть так: «Для мене відповідальність — це…»"],
+["«Зорко лише серце. Найголовнішого очима не побачиш.»","Що важливе в людях неможливо побачити з першого погляду? Коли ви помилялися, судячи за зовнішністю?","Почніть так: «Я погоджуюсь / не погоджуюсь, бо…»"],
+["«Усі дорослі спершу були дітьми, та мало хто з них про це пам’ятає.»","Що, на вашу думку, дорослі «забувають»? Що ви хотіли б не забути, коли виростете?","Почніть так: «Я хочу пам’ятати, що…»"],
+["«Якщо хочеш мати друзів — приручи мене.» (слова Лиса)","Що, на вашу думку, означає «приручити»? Чим дружба відрізняється від випадкового знайомства?","Почніть так: «Приручити — це…»"],
+["«Час, який ти згаяв на свою троянду, робить її такою важливою.»","Чому те, у що ми вкладаємо час і зусилля, стає для нас особливим? Наведіть приклад зі свого життя.","Почніть так: «Для мене особливим є…, тому що…»"]];
+const qs=document.getElementById('qs');
+C.forEach(c=>{const b=document.createElement('div');b.className='qc';b.tabIndex=0;b.setAttribute('role','button');b.setAttribute('aria-expanded','false');b.innerHTML=`${c[0]}<div class="hint"><p><b>Питання для обговорення:</b> ${c[1]}</p><p>${c[2]}</p><textarea aria-label="Ваша думка" placeholder="Напишіть два-три речення своїми словами…"></textarea><p style="font-size:.85rem;color:var(--soft);margin:8px 0 0">Цитату наведено за одним із українських перекладів; у вашому виданні слова можуть відрізнятися.</p></div>`;
+const tg=e=>{if(e.target.tagName==='TEXTAREA')return;if(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ')return;e.preventDefault();b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true')};b.onclick=tg;b.onkeydown=tg;qs.appendChild(b)});
+</script>
+</body>
+</html>
